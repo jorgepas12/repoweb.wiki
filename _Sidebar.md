@@ -1,3 +1,0 @@
-* PAGE1
-* PAGE2
-* PAGE3
